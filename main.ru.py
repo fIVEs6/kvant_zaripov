@@ -14,7 +14,7 @@ def build_query_string(base_url, **kwargs):
     joined_args = '&'.join(args_result)
 
     print(joined_args)
-    print("")
+    print(" ")
 
     return base_url + '?' + joined_args
 
